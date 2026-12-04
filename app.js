@@ -12,7 +12,7 @@ const customerRoutes = require('./src/routes/customerRoutes');
 const app = express();
 
 const allowedOrigins = [
-    'https://keroniks-wireless-payment.lovable.app',
+    'https://keroniks-wireless-payment.vercel.app',
     process.env.FRONTEND_URL
 ].filter(Boolean);
 
